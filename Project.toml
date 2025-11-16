@@ -1,0 +1,10 @@
+name = "Toonia"
+uuid = "0e2fa0f0-1281-40e8-9512-0f27776c4f06"
+version = "0.1.0"
+authors = ["Jassiel Ovando <jassielovando@protonmail.com>"]
+
+[deps]
+JSON = "682c06a0-de6a-54ab-a142-c8b1cf79cde6"
+
+[compat]
+JSON = "1.3.0"
